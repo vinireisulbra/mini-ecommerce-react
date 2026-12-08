@@ -1,0 +1,12 @@
+{
+  "produtos": [
+    { "id": 1, "nome": "Fone de Ouvido Bluetooth", "descricao": "Fone sem fio com cancelamento de ruído e até 30 horas de bateria.", "preco": 249.9, "imagem": "https://picsum.photos/seed/fone/400/300", "estoque": 15, "categoria": "Áudio" },
+    { "id": 2, "nome": "Teclado Mecânico", "descricao": "Teclado mecânico com switches azuis e iluminação RGB.", "preco": 329.9, "imagem": "https://picsum.photos/seed/teclado/400/300", "estoque": 8, "categoria": "Periféricos" },
+    { "id": 3, "nome": "Mouse Gamer", "descricao": "Mouse óptico com 6 botões programáveis e 12000 DPI.", "preco": 139.9, "imagem": "https://picsum.photos/seed/mouse/400/300", "estoque": 20, "categoria": "Periféricos" },
+    { "id": 4, "nome": "Monitor 24 polegadas", "descricao": "Monitor Full HD com painel IPS e taxa de atualização de 75 Hz.", "preco": 899.9, "imagem": "https://picsum.photos/seed/monitor/400/300", "estoque": 5, "categoria": "Monitores" },
+    { "id": 5, "nome": "Webcam Full HD", "descricao": "Webcam 1080p com microfone embutido, ideal para reuniões.", "preco": 189.9, "imagem": "https://picsum.photos/seed/webcam/400/300", "estoque": 0, "categoria": "Periféricos" },
+    { "id": 6, "nome": "Mochila para Notebook", "descricao": "Mochila resistente à água com compartimento acolchoado para notebook de até 15,6 polegadas.", "preco": 159.9, "imagem": "https://picsum.photos/seed/mochila/400/300", "estoque": 12, "categoria": "Acessórios" },
+    { "id": 7, "nome": "Cabo USB-C 2m", "descricao": "Cabo USB-C reforçado com carregamento rápido e transferência de dados.", "preco": 39.9, "imagem": "https://picsum.photos/seed/cabo/400/300", "estoque": 1, "categoria": "Acessórios" },
+    { "id": 8, "nome": "Suporte para Notebook", "descricao": "Suporte de alumínio com altura ajustável e base antiderrapante.", "preco": 119.9, "imagem": "https://picsum.photos/seed/suporte/400/300", "estoque": 10, "categoria": "Acessórios" }
+  ]
+}
